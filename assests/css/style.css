@@ -1,0 +1,139 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background: linear-gradient(135deg, #f9d423, #ff4e50); /* fundo vibrante amarelo -> vermelho */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container principal */
+.container {
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* gradiente roxo -> azul */
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    color: #fff; /* texto claro */
+    transition: transform 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-7px);
+}
+
+/* Título */
+.container h1 p {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+form label {
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+    text-align: left;
+    font-weight: 500;
+    color: #fff; /* labels brancas */
+}
+
+/* Inputs */
+form input {
+    padding: 12px 15px;
+    border: 2px solid #ffffff80; /* borda semi-transparente */
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.2); /* fundo colorido semi-transparente */
+    color: #fff;
+}
+
+form input::placeholder {
+    color: #ffffffcc;
+}
+
+form input:focus {
+    border-color: #ffeb3b; /* amarelo vivo */
+    outline: none;
+    box-shadow: 0 0 8px #ffeb3b;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Botão */
+form button {
+    padding: 14px;
+    background: linear-gradient(90deg, #ff512f, #dd2476); /* vermelho -> rosa */
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #dd2476, #ff512f);
+}
+
+/* Resultado do IMC */
+#resultado {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+#resultado.normal {
+    background-color: #12ec45; /* verde */
+}
+
+#resultado.sobrepeso {
+    background-color: #ffc107; /* amarelo */
+    color: #333;
+}
+
+#resultado.obesidade {
+    background-color: #dc3545; /* vermelho */
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .container h1 p {
+        font-size: 1.8rem;
+    }
+
+    form input, form button {
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+}
